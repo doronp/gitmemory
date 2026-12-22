@@ -32,7 +32,8 @@ maintained back-branches.
 | Version | Supported |
 |---|---|
 | `main` | yes |
-| 0.1.x | yes, once released |
+| 0.2.x | yes |
+| 0.1.x | no, upgrade to 0.2.0 |
 
 ## Scope
 
