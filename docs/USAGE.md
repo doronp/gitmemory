@@ -131,7 +131,7 @@ what it searches by default is what reaches the agent.
 `--all-kinds` adds every kind. `--project` and `--all-projects` cannot be
 combined, and no environment variable sets any of the three, so a search
 widens only when it is asked to. `recall --all-projects --all-kinds` searches
-what 0.2.0's `recall` searched. The order can still differ under the default
+what 0.1.0's `recall` searched. The order can still differ under the default
 `latest-user` policy: lines Claude Code marked as its own (`isMeta`, a
 compaction summary) no longer lead as the user's words. `-k` counts turns
 inside the scope.
